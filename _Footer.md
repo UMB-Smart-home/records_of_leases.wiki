@@ -1,1 +1,1 @@
-(c)2020 UMB Prírodovedecká fakulta
+(c)2020 UMB Fakulta prírodných vied
